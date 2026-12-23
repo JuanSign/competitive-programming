@@ -1,0 +1,15 @@
+# LaTeX build files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.listing
+*.lof
+*.lot
+*.run.xml
+*.synctex*
+*.toc
+**/latex/*.log
+**/latex/*.out
